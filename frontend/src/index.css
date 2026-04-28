@@ -1,0 +1,22 @@
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+}
+
+body { 
+  background: #080F1C; 
+}
+
+::-webkit-scrollbar { 
+  width: 6px; 
+}
+
+::-webkit-scrollbar-track { 
+  background: #0D1B2E; 
+}
+
+::-webkit-scrollbar-thumb { 
+  background: #1E3A5F; 
+  border-radius: 3px; 
+}
